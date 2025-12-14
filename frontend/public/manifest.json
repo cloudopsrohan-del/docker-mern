@@ -1,0 +1,9 @@
+{
+  "short_name": "MERN App",
+  "name": "MERN Docker Application",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
